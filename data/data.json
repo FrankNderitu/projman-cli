@@ -1,0 +1,28 @@
+{
+    "users": [
+        {
+            "user_id": 1,
+            "username": "alice",
+            "name": "Alice Smith",
+            "projects": [
+                {
+                    "project_id": 1,
+                    "name": "Mobile App Development",
+                    "description": "Build a new mobile application",
+                    "owner": "alice",
+                    "tasks": [
+                        {
+                            "task_id": 1,
+                            "title": "Design login screen",
+                            "description": "",
+                            "assigned_to": "alice",
+                            "completed": true,
+                            "created_at": "2026-06-11T19:32:50.859840"
+                        }
+                    ],
+                    "created_at": "2026-06-11T19:32:31.628289"
+                }
+            ]
+        }
+    ]
+}
